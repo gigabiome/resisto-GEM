@@ -1,0 +1,8 @@
+{
+  "name": "Minimal medium",
+  "description": "Minimal medium with only essential nutrients",
+  "metabolites": {
+    "glc__D_e": 1.0
+  },
+  "timestamp": "2026-11-11T15:29:11.195216"
+}

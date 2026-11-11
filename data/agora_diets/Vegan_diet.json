@@ -1,0 +1,23 @@
+{
+  "name": "Vegan diet",
+  "description": "Plant-based vegan diet",
+  "metabolites": {
+    "glc__D_e": 1.4,
+    "fru_e": 1.2,
+    "gal_e": 0.4,
+    "ac_e": 0.2,
+    "for_e": 0.15,
+    "succ_e": 0.08,
+    "ala__L_e": 0.1,
+    "arg__L_e": 0.12,
+    "asp__L_e": 0.1,
+    "glu__L_e": 0.14,
+    "gln__L_e": 0.1,
+    "leu__L_e": 0.08,
+    "lys__L_e": 0.06,
+    "phe__L_e": 0.06,
+    "thr__L_e": 0.07,
+    "val__L_e": 0.07
+  },
+  "timestamp": "2026-11-11T15:29:11.194946"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Ketogenic diet",
+  "description": "High-fat, low-carbohydrate ketogenic diet",
+  "metabolites": {
+    "glc__D_e": 0.2,
+    "fru_e": 0.05,
+    "acac_e": 0.5,
+    "ala__L_e": 0.22,
+    "arg__L_e": 0.14,
+    "asp__L_e": 0.12,
+    "glu__L_e": 0.16,
+    "gln__L_e": 0.13,
+    "leu__L_e": 0.13,
+    "lys__L_e": 0.12,
+    "phe__L_e": 0.09,
+    "thr__L_e": 0.1,
+    "val__L_e": 0.11
+  },
+  "timestamp": "2026-11-11T15:29:11.195081"
+}

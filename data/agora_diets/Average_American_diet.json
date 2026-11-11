@@ -1,0 +1,32 @@
+{
+  "name": "Average American diet",
+  "description": "Average American diet composition based on USDA dietary data",
+  "metabolites": {
+    "glc__D_e": 1.0,
+    "fru_e": 0.5,
+    "gal_e": 0.2,
+    "acac_e": 0.1,
+    "lac__L_e": 0.05,
+    "pyr_e": 0.02,
+    "succ_e": 0.01,
+    "ala__L_e": 0.15,
+    "arg__L_e": 0.1,
+    "asp__L_e": 0.08,
+    "glu__L_e": 0.12,
+    "gln__L_e": 0.09,
+    "gly_e": 0.07,
+    "his__L_e": 0.04,
+    "ile__L_e": 0.06,
+    "leu__L_e": 0.09,
+    "lys__L_e": 0.08,
+    "met__L_e": 0.03,
+    "phe__L_e": 0.06,
+    "pro_e": 0.05,
+    "ser__L_e": 0.07,
+    "thr__L_e": 0.06,
+    "trp__L_e": 0.02,
+    "tyr__L_e": 0.05,
+    "val__L_e": 0.07
+  },
+  "timestamp": "2026-11-11T15:29:11.194078"
+}

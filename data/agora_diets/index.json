@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-11-11T15:29:11.195327",
+  "diets": {
+    "Average_American_diet": {
+      "description": "Average American diet composition based on USDA dietary data",
+      "metabolites_count": 25,
+      "file": "Average_American_diet.json"
+    },
+    "Mediterranean_diet": {
+      "description": "Mediterranean diet high in vegetables, fruits, whole grains, legumes, and olive oil",
+      "metabolites_count": 16,
+      "file": "Mediterranean_diet.json"
+    },
+    "Western_diet_high_fat": {
+      "description": "Western diet high in saturated fats and processed foods",
+      "metabolites_count": 13,
+      "file": "Western_diet_high_fat.json"
+    },
+    "High_fiber_diet": {
+      "description": "High-fiber diet emphasizing whole grains, legumes, and vegetables",
+      "metabolites_count": 15,
+      "file": "High_fiber_diet.json"
+    },
+    "Low_fat_diet": {
+      "description": "Low-fat diet with emphasis on lean proteins and complex carbohydrates",
+      "metabolites_count": 13,
+      "file": "Low_fat_diet.json"
+    },
+    "Vegan_diet": {
+      "description": "Plant-based vegan diet",
+      "metabolites_count": 16,
+      "file": "Vegan_diet.json"
+    },
+    "Ketogenic_diet": {
+      "description": "High-fat, low-carbohydrate ketogenic diet",
+      "metabolites_count": 13,
+      "file": "Ketogenic_diet.json"
+    },
+    "Minimal_medium": {
+      "description": "Minimal medium with only essential nutrients",
+      "metabolites_count": 1,
+      "file": "Minimal_medium.json"
+    }
+  }
+}

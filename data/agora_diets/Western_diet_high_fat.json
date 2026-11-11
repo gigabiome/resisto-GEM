@@ -1,0 +1,20 @@
+{
+  "name": "Western diet high fat",
+  "description": "Western diet high in saturated fats and processed foods",
+  "metabolites": {
+    "glc__D_e": 0.8,
+    "fru_e": 0.3,
+    "acac_e": 0.2,
+    "ala__L_e": 0.2,
+    "arg__L_e": 0.12,
+    "asp__L_e": 0.1,
+    "glu__L_e": 0.14,
+    "gln__L_e": 0.11,
+    "leu__L_e": 0.11,
+    "lys__L_e": 0.1,
+    "phe__L_e": 0.08,
+    "thr__L_e": 0.08,
+    "val__L_e": 0.09
+  },
+  "timestamp": "2026-11-11T15:29:11.194513"
+}
