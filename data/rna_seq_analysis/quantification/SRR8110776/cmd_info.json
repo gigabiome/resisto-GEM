@@ -1,0 +1,15 @@
+{
+  "salmon_version": "2.12.0",
+  "index": "data/rna_seq_analysis/salmon_index/sa_nctc8325_index",
+  "libType": "A",
+  "output": "data/rna_seq_analysis/quantification/SRR8110776",
+  "mates1": [
+    "data/rna_seq_sa/SRR8110776_1.fastq.gz"
+  ],
+  "mates2": [
+    "data/rna_seq_sa/SRR8110776_2.fastq.gz"
+  ],
+  "unmatedReads": [],
+  "threads": 4,
+  "sketch": false
+}

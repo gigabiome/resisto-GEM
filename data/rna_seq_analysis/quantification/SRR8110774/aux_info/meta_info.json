@@ -1,0 +1,77 @@
+{
+  "salmon_version": "2.12.0",
+  "samp_type": "none",
+  "opt_type": "vb",
+  "quant_errors": [],
+  "num_libraries": 1,
+  "library_types": [
+    "IU"
+  ],
+  "frag_dist_length": 1001,
+  "frag_length_mean": 161.5531574740201,
+  "frag_length_sd": 54.736769307517044,
+  "frag_length_source": "reads",
+  "seq_bias_correct": false,
+  "gc_bias_correct": false,
+  "pos_bias_correct": false,
+  "num_bias_bins": 0,
+  "mapping_type": "mapping",
+  "keep_duplicates": false,
+  "index_seq_hash": "b6eb4881fd633a39d906c6a1af9525d866d1e82a93b64a62b1c18c8352dde747",
+  "index_name_hash": "1ae53a535a7860a49e0cc2bb843fe242bf278ca2d31a380b685af486aa877fc8",
+  "index_seq_hash512": "d71e471c4b8c7cb9ea2639a1025fd4d3fc4d62bc87f9e610b338fa32a04736c85b1d5fd1ef69158c3c45daee0ef218625c58ee1643e258f7347431887da7a251",
+  "index_name_hash512": "d4244bda7c9d63c7e316d6788880b6986b52a2e507393e3c2818bb2154ebefb86e50cef7eefa338b8f770e4face456fd0afb89ca4d87e3130399ca359649158d",
+  "index_decoy_seq_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "index_decoy_name_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "num_valid_targets": 2766,
+  "num_decoy_targets": 0,
+  "num_eq_classes": 1407,
+  "serialized_eq_classes": false,
+  "eq_class_properties": [
+    "range_factorized",
+    "gzipped"
+  ],
+  "length_classes": [
+    327,
+    591,
+    867,
+    1227,
+    28608
+  ],
+  "num_processed": 853091,
+  "num_mapped": 18708,
+  "num_dovetail_fragments": 88,
+  "num_fragments_filtered_vm": 2297,
+  "num_alignments_below_threshold_for_mapped_fragments_vm": 904,
+  "percent_mapped": 2.1929665182260742,
+  "num_decoy_fragments": 0,
+  "inference_truncated_mass": 0.0,
+  "num_bootstraps": 0,
+  "num_orphan": 1195,
+  "range_factorization_bins": 4,
+  "meta_info_complete": true,
+  "num_em_iterations": 50,
+  "em_converged": true,
+  "em_components": {
+    "stop_rule": "projected",
+    "num_components": 1388,
+    "num_unconverged": 0,
+    "num_at_max_iter": 0,
+    "fraction_reads_at_max_iter": -0.0,
+    "median_iterations": 50
+  },
+  "detected_library_type": "IU",
+  "inference_path": "deterministic",
+  "total_time_seconds": 1.2479439579999998,
+  "peak_rss_kb": 0,
+  "diagnostics": [
+    {
+      "code": "very_low_mapping_rate",
+      "severity": "warning",
+      "message": "very low mapping rate (2.2%): the reference likely does not match these reads (wrong reference/organism or heavy contamination)"
+    }
+  ],
+  "call": "quant",
+  "start_time": "Thu Nov 19 23:10:08 2026",
+  "end_time": "Thu Nov 19 23:10:09 2026"
+}
