@@ -62,7 +62,7 @@
   },
   "detected_library_type": "IU",
   "inference_path": "deterministic",
-  "total_time_seconds": 1.2971554170000001,
+  "total_time_seconds": 1.291122875,
   "peak_rss_kb": 0,
   "diagnostics": [
     {
@@ -72,6 +72,6 @@
     }
   ],
   "call": "quant",
-  "start_time": "Thu Nov 19 23:10:09 2026",
-  "end_time": "Thu Nov 19 23:10:10 2026"
+  "start_time": "Thu Nov 19 23:35:29 2026",
+  "end_time": "Thu Nov 19 23:35:30 2026"
 }

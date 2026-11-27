@@ -1,7 +1,7 @@
 {
   "read_files": [
-    "data/rna_seq_sa/SRR8110775_1.fastq.gz",
-    "data/rna_seq_sa/SRR8110775_2.fastq.gz"
+    "data/rna_seq_analysis/reads/SRR8110775_1.fastq.gz",
+    "data/rna_seq_analysis/reads/SRR8110775_2.fastq.gz"
   ],
   "expected_format": "IU",
   "compatible_fragment_ratio": 1.0,
